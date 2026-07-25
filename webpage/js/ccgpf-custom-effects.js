@@ -23,5 +23,3 @@
     ],  {duration: 2000, fade: 750});
     
   })(window.jQuery);
-
-
