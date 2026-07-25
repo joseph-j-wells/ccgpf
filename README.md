@@ -1,4 +1,4 @@
-# ccgpf Website
+## ccgpf Website
 Website for The Christ Church Gospel Partners Fund
 The webpage is entirely static, using only HTML, CSS and JavaScript files
 
