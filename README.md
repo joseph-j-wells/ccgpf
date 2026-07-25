@@ -19,5 +19,6 @@ The image gallery will automatically resize so more images can be added without 
 Others are welcome to continue working on the Website.
 
 #
-If any issues are found, please feel free to contact me; /n
+If any issues are found, please feel free to contact me;
+
 Joseph Wells - jjwellsiow@gmail.com
