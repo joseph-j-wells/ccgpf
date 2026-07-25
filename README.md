@@ -18,7 +18,7 @@ The backstrech behind the passage can cycle between images by adding more (ccgpf
 The image gallery will automatically resize so more images can be added without further modification (index.html IMAGE GALLERY).
 Others are welcome to continue working on the Website.
 
-#
-If any issues are found, please feel free to contact me;
+##
+If any issues are found, please feel free to contact me
 
 Joseph Wells - jjwellsiow@gmail.com
