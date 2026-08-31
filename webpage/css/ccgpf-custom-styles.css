@@ -252,12 +252,12 @@ strong {
 }
 
 .navbar-title {
-  font-size: 45px;
+  font-size: 48px;
   color: var(--white-color);
 }
 
 .strapline {
-	font-size: 27px;
+	font-size: 28px;
 	color: var(--primary-color);
 }
 
@@ -416,7 +416,7 @@ strong {
 	}
   
 	.strapline {
-		font-size: 22px;
+		font-size: 24px;
 	}
 	
 }
@@ -459,6 +459,10 @@ strong {
 
   h6 {
     font-size: 18px;
+  }
+  
+  p {
+	  font-size: 22px;
   }
 	
   .section-padding {
@@ -522,7 +526,7 @@ strong {
   }
   
   .strapline {
-	  font-size: 17px;
+	  font-size: 18px;
   }
   
   h1 {
@@ -531,6 +535,10 @@ strong {
 
   h2 {
     font-size: 22px;
+  }
+  
+  p {
+	  font-size: 20px;
   }
 
   .paddingText {
@@ -569,11 +577,11 @@ strong {
   }
   
   .navbar-title {
-	  font-size: 19px;
+	  font-size: 3vw;
   }
   
   .strapline {
-	  font-size: 15px;
+	  font-size: 2.5vw;
   }
   
 }
